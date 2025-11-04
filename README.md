@@ -58,7 +58,7 @@ Download the latest release for your platform from the [releases page](https://g
 
 **Supported Platforms:**
 - Linux (x86_64, aarch64, loongarch64)
-- macOS (x86_64, aarch64)  
+- macOS (x86_64, aarch64)
 - Windows (x86_64)
 
 ### Method 3: Homebrew (macOS/Linux)
@@ -112,6 +112,7 @@ The language server accepts configuration via LSP initialization options:
 {
   "journal_file": "/path/to/main.beancount",
   "formatting": {
+    "enable": true,
     "prefix_width": 30,
     "num_width": 10,
     "currency_column": 60,
@@ -131,6 +132,7 @@ The language server accepts configuration via LSP initialization options:
 
 | Option | Type | Description | Default | Bean-format Equivalent |
 |--------|------|-------------|---------|----------------------|
+| `enable` | boolean | Controls all formatting functionality | true | N/A |
 | `prefix_width` | number | Fixed width for account names (overrides auto-detection) | Auto-calculated | `--prefix-width` (`-w`) |
 | `num_width` | number | Fixed width for number alignment (overrides auto-detection) | Auto-calculated | `--num-width` (`-W`) |
 | `currency_column` | number | Align currencies at this specific column | None (right-align) | `--currency-column` (`-c`) |

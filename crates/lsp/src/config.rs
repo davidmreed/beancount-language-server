@@ -11,6 +11,8 @@ pub struct Config {
 
 #[derive(Debug, Clone)]
 pub struct FormattingConfig {
+    /// Control all formatting activity. Defaults to enabled.
+    pub enable: bool,
     /// Use this prefix width instead of determining an optimal value automatically.
     /// Corresponds to bean-format's --prefix-width (-w) option.
     pub prefix_width: Option<usize>,
@@ -40,6 +42,7 @@ pub struct FormattingConfig {
 impl FormattingConfig {
     pub fn default() -> Self {
         Self {
+            enable: true,
             prefix_width: None,
             num_width: None,
             currency_column: None,
@@ -72,6 +75,9 @@ impl Config {
 
             // Update formatting configuration
             if let Some(formatting) = beancount_lsp_settings.formatting {
+                if let Some(enable) = formatting.enable {
+                    self.formatting.enable = enable;
+                }
                 if let Some(prefix_width) = formatting.prefix_width {
                     self.formatting.prefix_width = Some(prefix_width);
                 }
@@ -105,6 +111,9 @@ pub struct BeancountLspOptions {
 
 #[derive(Debug, Clone, Default, Deserialize, Serialize)]
 pub struct FormattingOptions {
+    /// Control all formatting functionality. Defaults to enabled.
+    pub enable: Option<bool>,
+
     /// Use this prefix width instead of determining an optimal value automatically.
     pub prefix_width: Option<usize>,
 

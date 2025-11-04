@@ -116,6 +116,10 @@ pub mod text_document {
             "Formatting requested for: {}",
             params.text_document.uri.as_str()
         );
+        if !snapshot.config.formatting.enable {
+            tracing::debug!("Formatting disabled; taking no action.");
+            return Ok(None);
+        }
         tracing::debug!(
             "Formatting options: tab_size={}, insert_spaces={}",
             params.options.tab_size,

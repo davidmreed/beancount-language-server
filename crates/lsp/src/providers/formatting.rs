@@ -969,6 +969,7 @@ mod tests {
 
         // Test with custom prefix width of 30
         let format_config = crate::config::FormattingConfig {
+            enable: true,
             prefix_width: Some(30),
             num_width: None,
             currency_column: None,
@@ -1012,6 +1013,7 @@ mod tests {
 
         // Test with custom number width of 12
         let format_config = crate::config::FormattingConfig {
+            enable: true,
             prefix_width: None,
             num_width: Some(12),
             currency_column: None,
@@ -1058,6 +1060,7 @@ mod tests {
 
         // Test with currency column alignment at column 50
         let format_config = crate::config::FormattingConfig {
+            enable: true,
             prefix_width: None,
             num_width: None,
             currency_column: Some(50),
@@ -1094,6 +1097,7 @@ mod tests {
 
         // Test with combined prefix-width and currency-column
         let format_config = crate::config::FormattingConfig {
+            enable: true,
             prefix_width: Some(25),
             num_width: None,
             currency_column: Some(40),
@@ -1129,6 +1133,7 @@ mod tests {
 
         // Test with custom account-amount spacing
         let format_config = crate::config::FormattingConfig {
+            enable: true,
             prefix_width: None,
             num_width: None,
             currency_column: None,
@@ -1178,6 +1183,7 @@ mod tests {
 
         // Test bean-format configuration with balance directives
         let format_config = crate::config::FormattingConfig {
+            enable: true,
             prefix_width: Some(35),
             num_width: None,
             currency_column: None,
@@ -1232,6 +1238,7 @@ mod tests {
 
         // Test with 2 spaces between number and currency
         let format_config = crate::config::FormattingConfig {
+            enable: true,
             prefix_width: None,
             num_width: None,
             currency_column: None,
@@ -1277,6 +1284,7 @@ mod tests {
 
         // Test with 0 spaces between number and currency (no space)
         let format_config = crate::config::FormattingConfig {
+            enable: true,
             prefix_width: None,
             num_width: None,
             currency_column: None,
@@ -1313,6 +1321,7 @@ mod tests {
 
         // Test reducing from 5 spaces to 1 space between number and currency
         let format_config = crate::config::FormattingConfig {
+            enable: true,
             prefix_width: None,
             num_width: None,
             currency_column: None,
@@ -1362,6 +1371,7 @@ mod tests {
 "#;
 
         let format_config = crate::config::FormattingConfig {
+            enable: true,
             prefix_width: None,
             num_width: None,
             currency_column: None,
@@ -1425,6 +1435,7 @@ mod tests {
 "#;
 
         let format_config = crate::config::FormattingConfig {
+            enable: true,
             prefix_width: None,
             num_width: None,
             currency_column: None,
@@ -1630,6 +1641,7 @@ mod tests {
 
         // Test currency alignment at an exact column
         let format_config = crate::config::FormattingConfig {
+            enable: true,
             prefix_width: None,
             num_width: None,
             currency_column: Some(30),
@@ -1680,6 +1692,7 @@ mod tests {
 "#;
 
         let format_config = crate::config::FormattingConfig {
+            enable: true,
             prefix_width: None,
             num_width: None,
             currency_column: None,
@@ -1724,6 +1737,7 @@ mod tests {
 "#;
 
         let format_config = crate::config::FormattingConfig {
+            enable: true,
             prefix_width: None,
             num_width: None,
             currency_column: None,
@@ -1764,6 +1778,7 @@ mod tests {
 "#;
 
         let format_config = crate::config::FormattingConfig {
+            enable: true,
             prefix_width: None,
             num_width: None,
             currency_column: None,
